@@ -13,7 +13,7 @@ An unofficial Persian-first media catalogue and player for LG webOS TVs. It conn
 - Online Persian subtitles through SubDL using your own API key and available title identifiers.
 
 ## Download
-Source upload is pending. Once the source files are uploaded, use **Code → Download ZIP**. This is a developer-mode source package, not an LG Content Store app or a prebuilt IPK.
+[Download source ZIP](https://github.com/saeid-isanejad/CCloud-TV-webOS/archive/refs/heads/main.zip) or use **Code → Download ZIP**. This is a developer-mode source package, not an LG Content Store app or a prebuilt IPK.
 
 ## Installation (Windows)
 1. Install Node.js/npm and webOS CLI: `npm.cmd install -g @webos-tools/cli@3.2.6`.
