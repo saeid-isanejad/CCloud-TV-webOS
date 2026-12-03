@@ -2,8 +2,8 @@
 setlocal EnableExtensions
 cd /d "%~dp0"
 set "APPID=com.custom.ccloud.tv"
-set "VERSION=1.0.53"
-set "PACKAGE=%~dp0com.custom.ccloud.tv_1.0.53_all.ipk"
+set "VERSION=1.0.54"
+set "PACKAGE=%~dp0com.custom.ccloud.tv_1.0.54_all.ipk"
 set "LOG=%TEMP%\ccloud_install_1025.log"
 where ares-package.cmd >nul 2>&1
 if errorlevel 1 goto missing_cli
