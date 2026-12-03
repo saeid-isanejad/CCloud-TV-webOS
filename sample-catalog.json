@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"id":"movie-001","kind":"movie","title":"فیلم نمونه شخصی","year":"2026","genre":"آزمایشی","description":"آدرس URL را با لینک مستقیم و مجاز فیلم خود جایگزین کنید.","poster":"","url":""},
+    {"id":"series-001","kind":"series","title":"سریال نمونه شخصی","year":"2026","genre":"آزمایشی","description":"ساختار فصل و قسمت", "poster":"", "seasons":[{"number":1,"title":"فصل اول","episodes":[{"id":"ep-01","number":1,"title":"قسمت اول","description":"توضیحات قسمت","duration":"45 دقیقه","url":""},{"id":"ep-02","number":2,"title":"قسمت دوم","url":""}]}]}
+  ]
+}

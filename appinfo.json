@@ -1,0 +1,12 @@
+{
+  "id": "com.custom.ccloud.tv",
+  "version": "1.0.53",
+  "vendor": "Personal",
+  "type": "web",
+  "main": "index.html",
+  "title": "CCloud TV",
+  "icon": "icon-v106.png",
+  "largeIcon": "largeIcon-v106.png",
+  "resolution": "1920x1080",
+  "requiredACG": []
+}
